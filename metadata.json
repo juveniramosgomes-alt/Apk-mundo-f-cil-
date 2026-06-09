@@ -1,0 +1,6 @@
+{
+  "name": "Mundo Fácil",
+  "description": "Um super aplicativo multifuncional e inteligente para simplificar sua vida digital com IA, ganhos online, comunidade, cursos, bem-estar e entretenimento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
